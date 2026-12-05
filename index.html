@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Type Atlas by Richard Demeter</title>
+<meta name="description" content="A visual atlas of the main type styles: anatomy, rules, history and famous fonts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<meta name="theme-color" content="#f2f2f2">
+<script>(function(){var t;try{t=localStorage.getItem('atlas-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a href="#/" class="brand"><span class="mark">T.</span><span>Type Atlas <small>by Richard Demeter</small></span></a>
+<nav><a href="#/">Library</a><a href="#/identify">Font lab</a><button class="theme" type="button">Dark</button></nav></header>
+<main id="app" tabindex="-1"></main>
+<footer><span>Type Atlas by Richard Demeter</span><span>A field guide to type</span></footer>
+<a class="site" href="https://rdemeter.co.uk" target="_blank" rel="noopener">rdemeter.co.uk</a>
+<script src="data.js"></script>
+<script src="history.js"></script>
+<script src="analyse.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
